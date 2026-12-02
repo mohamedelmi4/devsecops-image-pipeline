@@ -18,7 +18,7 @@ A CI/CD pipeline that builds a Docker image and scans with Trivy for any vunerab
 
  1. 45 HIGH vulnerabilities on the first scan
 
-**Problem: Trivy reported 45 HIGH findings in the Debian base image.
-**Investigation: The report showed every finding was in the OS layer, not my Python dependencies.
-**Solution: Filtered unfixable issues with `--ignore-unfixed`, refreshed the base image with `--pull`, and patched the remaining package with `apt-get upgrade`.
-**Lesson: Security scanning is about triage, not just detection  
+** Problem: Trivy reported 45 HIGH findings in the Debian base image.
+** Investigation: The report showed every finding was in the OS layer, not my Python dependencies.
+** Solution: Filtered unfixable issues with `--ignore-unfixed`, refreshed the base image with `--pull`, and patched the remaining package with `apt-get upgrade`.
+** Lesson: Security scanning is about triage, not just detection  
